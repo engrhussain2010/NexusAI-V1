@@ -1,0 +1,8 @@
+streamlit>=1.40,<2
+requests>=2.32,<3
+PyMuPDF>=1.24,<2
+pandas>=2.2,<3
+numpy>=1.26,<3
+sympy>=1.13,<2
+matplotlib>=3.8,<4
+reportlab>=4.2,<5
