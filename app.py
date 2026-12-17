@@ -1,6 +1,17 @@
 """NexusAI V1.5 | Four-agent, bounded tool-enabled scientific workspace.
 Run: streamlit run app.py. No arbitrary code execution or paid-service calls by default.
-"""
+"""llll
+
+
+
+
+
+llll
+
+
+
+
+llll
 import base64
 import textwrap
 import time
